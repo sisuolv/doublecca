@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data and Embeddings (too large for git)
+embeddings/*.pt
+embeddings/**/*.pt
+*.pth
+*.ckpt
+
+# Dataset files (should be downloaded separately)
+datasets/data/waterbirds/
+datasets/data/celebA/
+datasets/data/*/img_align_celeba/
+*.csv
+
+# Logs and outputs
+*.log
+wandb/
+outputs/
+results/
+
+# OS
+.DS_Store
+Thumbs.db
